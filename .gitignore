@@ -1,0 +1,23 @@
+# Rust build output
+/target/
+
+# Packaged binary & WebView2 cache
+/dist/
+*.WebView2/
+
+# Python legacy cache
+__pycache__/
+*.py[cod]
+
+# Logs & local state
+*.log
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
